@@ -923,9 +923,9 @@ call_for_papers = [
         "projects": []
     },
     {
-        "journal": "Nature Medicine",
+        "journal": "Nature Communications/Nature Medicine/Communications Medicine/Communications Health/npj Digital Medicine",
         "impact": "87.3",
-        "due_date": "2026-11-09",
+        "due_date": "2027-02-12",
         "topic": "Digital Medicine for Infectious Diseases",
         "website": "https://www.nature.com/collections/ddhbhbfgid",
         "projects": []
@@ -1045,7 +1045,7 @@ call_for_papers = [
     {
         "journal": "Scientific Data",
         "impact": "4.0",
-        "due_date": "2026-12-12",
+        "due_date": "2027-03-12",
         "topic": "Bacteria, archaea and virus genomics",
         "website": "https://www.nature.com/collections/ejchgjiajh",
         "projects": []
@@ -1181,7 +1181,7 @@ call_for_papers = [
     {
         "journal": "Communications Health",
         "impact": "N/A",
-        "due_date": "2026-12-31",
+        "due_date": "2027-03-31",
         "topic": "Bridging environmental microbes to human, animal and planetary health",
         "website": "https://www.nature.com/collections/hjahhiejef",
         "projects": []
@@ -1281,6 +1281,162 @@ call_for_papers = [
         "topic": "Bench-to-Bedside Initiative",
         "website": "https://www.cell.com/cp/special-issues/call-for-papers/bench-to-bedside-initiative",
         "projects": []
+    },
+    {
+        "journal": "npj Antimicrobials and Resistance/npj Biofilms and Microbiomes/Scientific Reports",
+        "impact": "9.3",
+        "due_date": "2027-04-01",
+        "topic": "AMR and microbiome",
+        "website": "https://www.nature.com/collections/eaiahagigj",
+        "projects": [
+            "https://github.com/mcphersonlab/amr-env-food",
+            "https://github.com/mcphersonlab/amr-env-water",
+            "https://github.com/mcphersonlab/amr-klebsiella-pneumoniae",
+            "https://github.com/mcphersonlab/amr-enterococcus-faecium",
+            "https://github.com/mcphersonlab/amr-acinetobacter-baumannii",
+            "https://github.com/mcphersonlab/amr-clostridioides-difficile",
+            "https://github.com/mcphersonlab/mgx-cdi-vre",
+            "https://github.com/mcphersonlab/MicroSCOPE"
+        ]
+    },
+    {
+        "journal": "npj Antimicrobials and Resistance",
+        "impact": "8.7",
+        "due_date": "2027-08-20",
+        "topic": "AMR genomic surveillance and epidemiology in LMICs",
+        "website": "https://www.nature.com/collections/dgghhacede",
+        "projects": ["https://github.com/mcphersonlab/amr-staphylococcus-aureus"]
+    },
+    {
+        "journal": "npj Viruses",
+        "impact": "N/A",
+        "due_date": "2027-09-02",
+        "topic": "Artificial intelligence in virology",
+        "website": "https://www.nature.com/collections/acgaehfjff",
+        "projects": [
+            "https://github.com/mcphersonlab/ai-forecast-influenza",
+            "https://github.com/mcphersonlab/mgx-virome",
+            "https://github.com/mcphersonlab/epi-hbv",
+            "https://github.com/mcphersonlab/pcol-vcddmde-hbv",
+            "https://github.com/mcphersonlab/phys-hiv-lenacapavir"
+        ]
+    },
+    {
+        "journal": "npj Digital Medicine",
+        "impact": "15.1",
+        "due_date": "2027-04-30",
+        "topic": "Computational drug repurposing in the era of multimodal data and artificial intelligence",
+        "website": "https://www.nature.com/collections/faheahbdeg",
+        "projects": [
+            "https://github.com/mcphersonlab/ai-amr",
+            "https://github.com/mcphersonlab/ai-forecast-pharmacology",
+            "https://github.com/mcphersonlab/structure-function-pharmacology",
+            "https://github.com/mcphersonlab/SpaceTime"
+        ]
+    },
+    {
+        "journal": "Nutrition & Diabetes",
+        "impact": "N/A",
+        "due_date": "2027-07-31",
+        "topic": "The gut microbiome",
+        "website": "https://www.nature.com/collections/ejeefajafh",
+        "projects": [
+            "https://github.com/mcphersonlab/mgx-mbx-glp-1",
+            "https://github.com/mcphersonlab/mgx-mbx-abx-cdi",
+            "https://github.com/mcphersonlab/mgx-mbx-colorectal-cancer"
+        ]
+    },
+    {
+        "journal": "Genome Biology",
+        "impact": "9.4",
+        "due_date": "2027-06-30",
+        "topic": "Interpretable AI for genomic discovery",
+        "website": "https://link.springer.com/collections/jccaeiagjf",
+        "projects": ["https://github.com/mcphersonlab/namd-adk"]
+    },
+    {
+        "journal": "BMC Artificial Intelligence",
+        "impact": "4.6",
+        "due_date": "2027-07-14",
+        "topic": "Microbiome complexity unlocked by computational intelligence",
+        "website": "https://link.springer.com/collections/jhefedbcff",
+        "projects": [
+            "https://github.com/mcphersonlab/MicrobiomeHUES",
+            "https://github.com/mcphersonlab/clostridioides_atlas",
+            "https://github.com/mcphersonlab/env-mgx-pd"
+        ]
+    },
+    {
+        "journal": "BMC Pharmacology and Toxicology",
+        "impact": "N/A",
+        "due_date": "2027-06-22",
+        "topic": "AI and machine learning for drug discovery",
+        "website": "https://link.springer.com/collections/daeecagfej",
+        "projects": ["https://github.com/mcphersonlab/pharm-comm-ai"]
+    },
+    {
+        "journal": "BMC Infectious Diseases",
+        "impact": "3.1",
+        "due_date": "2027-06-30",
+        "topic": "Combatting AMR in infectious disease management",
+        "website": "https://link.springer.com/collections/cejfecjbbg",
+        "projects": [
+            "https://github.com/mcphersonlab/amr-candida-auris",
+            "https://github.com/mcphersonlab/amr-aspergillus-fumigatus",
+            "https://github.com/mcphersonlab/amr-lomentospora-prolificans",
+            "https://github.com/mcphersonlab/amr-mycobacterium-tuberculosis"
+        ]
+    },
+    {
+        "journal": "Future Journal of Pharmaceutical Sciences",
+        "impact": "N/A",
+        "due_date": "2027-04-06",
+        "topic": "Antimicrobial resistance: challenges and new therapeutic approaches",
+        "website": "https://link.springer.com/collections/bcafaaibfe",
+        "projects": ["https://github.com/mcphersonlab/amr-neisseria-gonorrhoeae"]
+    },
+    {
+        "journal": "Journal of Medicinal Chemistry",
+        "impact": "6.8",
+        "due_date": "2027-04-30",
+        "topic": "Advances and challenges in DMPK in drug discovery",
+        "website": "https://axial.acs.org/medicinal-chemistry/call-for-papers-advances-and-challenges-in-dmpk-in-drug-discovery",
+        "projects": ["https://github.com/mcphersonlab/ai-forecast-pharmacology"]
+    },
+    {
+        "journal": "Infection and Immunity",
+        "impact": "3.1",
+        "due_date": "2027-03-31",
+        "topic": "Bacterial antagonism and microbial competition",
+        "website": "https://journals.asm.org/journal/iai/bacterial-antagonism",
+        "projects": [
+            "https://github.com/mcphersonlab/mgx-clostridioides-difficile",
+            "https://github.com/mcphersonlab/mgx-immunol-regulatory-t-cells",
+            "https://github.com/mcphersonlab/mgx-abx-healthy"
+        ]
+    },
+    {
+        "journal": "Evolution, Medicine, and Public Health",
+        "impact": "N/A",
+        "due_date": "2027-01-31",
+        "topic": "Microbial evolution: impacts on human health",
+        "website": "https://academic.oup.com/emph/pages/microbial-evolution",
+        "projects": [
+            "https://github.com/mcphersonlab/EarthEpi",
+            "https://github.com/mcphersonlab/StormPath",
+            "https://github.com/mcphersonlab/amr-hiv"
+        ]
+    },
+    {
+        "journal": "Frontiers in Microbiology",
+        "impact": "5.8",
+        "due_date": "2027-03-28",
+        "topic": "Computational and AI-enabled targeting of microbial antimicrobial resistance and virulence",
+        "website": "https://www.frontiersin.org/research-topics/83645/computational-and-ai-enabled-targeting-of-microbial-antimicrobial-resistance-and-virulence",
+        "projects": [
+            "https://github.com/mcphersonlab/amr-pseudomonas-aeruginosa",
+            "https://github.com/mcphersonlab/pcol-biofilm-rifamycins"
+        ]
     }
 ]
 
@@ -1288,8 +1444,10 @@ call_for_papers = [
 # Captures project_name, project_url, journal, website, and deadline_text
 # from each row in the Current Active Projects markdown table.
 _PROJECT_ROW_PATTERN = re.compile(
-    r"\| \[([^\]]+)\]\((https://github\.com/[^)]+)\) \| .*? \| \*\*\[([^\]]+)\]\(([^)]+)\)\*\*<br><em>Deadline: ([^<]+)</em> \|",
-    re.DOTALL,
+    r"^\| \[([^\]]+)\]\((https://github\.com/[^)]+)\) \| "
+    r"[^|\n]* \| \*\*\[([^\]]+)\]\(([^)]+)\)\*\*<br><em>Deadline: ([^<]+)</em> "
+    r"\| [^|\n]* \|$",
+    re.MULTILINE,
 )
 
 SPECIAL_CALL_DUE_DATE_RULES = {
@@ -1376,26 +1534,13 @@ def _sync_active_project_calls(papers_data):
     if not active_project_calls:
         return papers_data
 
-    expected_by_project = {item["project_url"]: item for item in active_project_calls}
-    synced_papers = []
-
-    for paper in papers_data:
-        synced_paper = dict(paper)
-        raw_projects = synced_paper.get("projects") or []
-        projects = []
-        for project_url in raw_projects:
-            if not isinstance(project_url, str) or not project_url.strip():
-                continue
-            expected = expected_by_project.get(project_url)
-            # When a project's journal, link, or deadline changes in projects.qmd,
-            # drop the stale association from older call entries so the shared data
-            # matches the Current Active Projects table exactly.
-            if expected and not _paper_matches_expected(synced_paper, expected):
-                continue
-            if project_url not in projects:
-                projects.append(project_url)
-        synced_paper["projects"] = projects
-        synced_papers.append(synced_paper)
+    synced_papers = [dict(paper) for paper in papers_data]
+    configured_project_urls = {
+        project_url.strip()
+        for paper in synced_papers
+        for project_url in (paper.get("projects") or [])
+        if isinstance(project_url, str) and project_url.strip()
+    }
 
     # Reuse known journal impact factors when a new row must be appended from
     # projects.qmd so we do not regress to N/A for journals already tracked here.
@@ -1422,6 +1567,15 @@ def _sync_active_project_calls(papers_data):
             ),
             None,
         )
+
+        items = [
+            item
+            for item in items
+            if item["project_url"] not in configured_project_urls
+            and (matching_entry is None or not matching_entry.get("projects"))
+        ]
+        if not items:
+            continue
 
         project_urls = []
         topic_parts = []
