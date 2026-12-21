@@ -8,8 +8,10 @@ on:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
+      pull-requests: write
 
     steps:
       - name: Checkout
@@ -26,13 +28,13 @@ jobs:
           pip install requests beautifulsoup4 lxml
 
       - name: Fetch conference pages
-        run: python3 scripts/fetch_conference_dates.py
+        run: python3 scripts/fetch_conference_dates.py > /tmp/conference_report.json
 
       - name: Prepare proposals
-        run: python3 scripts/prepare_conference_updates.py
+        run: python3 scripts/prepare_conference_updates.py > /tmp/conference_proposals.json
 
       - name: Select update candidates
-        run: python3 scripts/select_updates.py
+        run: python3 scripts/select_updates.py > /tmp/candidates.json
 
       - name: Apply updates
         run: python3 scripts/apply_updates.py
@@ -40,19 +42,38 @@ jobs:
       - name: Update projects opportunities table
         run: python3 scripts/update_projects_opportunities.py
 
-      - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v5
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: Automated research opportunities updates
-          branch: auto/conference-updates
-          title: Automated research opportunities updates
-          body: |
-            This PR was created automatically by the monthly research opportunities workflow.
+      - name: Commit and create pull request
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          branch="auto/conference-updates"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add research/_conferences_data.py research/projects/index.qmd
+
+          if git diff --cached --quiet; then
+            echo "No research opportunity updates were found."
+            exit 0
+          fi
+
+          git checkout -B "$branch"
+          git commit -m "Automated research opportunities updates"
+          git push --force origin "HEAD:$branch"
+
+          pull_request="$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$pull_request" ]; then
+            echo "Updated pull request #$pull_request from $branch."
+            exit 0
+          fi
+
+          gh pr create \
+            --base main \
+            --head "$branch" \
+            --title "Automated research opportunities updates" \
+            --body "This PR was created automatically by the monthly research opportunities workflow.
 
             Included updates:
             - Conference date updates when high-confidence matches are found on official websites
             - Projects table refresh with best next conference abstract opportunity and best call for papers per project
 
-            Please review before merging.
-          labels: automated,conferences,projects
+            Please review before merging."
