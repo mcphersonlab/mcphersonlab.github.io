@@ -4,8 +4,6 @@ listing:
   - id: education
     contents: 
       - ce/index.qmd
-      - courses/index.qmd
-      - lectures/index.qmd
       - textbooks/index.qmd
       - workshops/index.qmd
       - ai-notebooklms/index.qmd
